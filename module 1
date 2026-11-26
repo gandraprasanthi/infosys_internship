@@ -1,0 +1,36 @@
+
+import random
+
+def generate_persona():
+
+    occupations = [
+        "Student",
+        "Software Engineer",
+        "Business Owner",
+        "Teacher",
+        "Designer"
+    ]
+
+    interests = [
+        "Electronics",
+        "Fashion",
+        "Food",
+        "Travel",
+        "Fitness"
+    ]
+
+    persona = {
+        "name": "User_" + str(random.randint(100, 999)),
+        "age": random.randint(18, 60),
+        "occupation": random.choice(occupations),
+        "interest": random.choice(interests),
+        "budget": random.choice(["Low", "Medium", "High"])
+    }
+
+    return persona
+
+
+# Generate 5 synthetic users
+for i in range(5):
+    user = generate_persona()
+    print(user)
